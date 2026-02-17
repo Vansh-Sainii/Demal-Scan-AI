@@ -1,0 +1,2 @@
+timestamp,source,prediction,confidence,wrinkles,dark spots,puffy eyes,clear skin
+2026-02-17 21:18:10,images.jpeg,wrinkles,97.27%,97.27%,0.05%,2.05%,0.63%
